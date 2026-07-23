@@ -1,6 +1,6 @@
 # 🚚 Dashboard Operativo: Análisis de Cumplimiento Logístico (OTIF)
 
-![Dashboard Preview](dashboard_preview1.png)
+![Dashboard Preview](Dashboard_preview1)
 
 ## 📌 Descripción del Proyecto
 Este proyecto consiste en una solución analítica *end-to-end* desarrollada en **Microsoft Excel** y **Power Pivot** para auditar el desempeño y nivel de servicio de proveedores logísticos mediante el indicador clave **OTIF (On-Time In-Full)**.
